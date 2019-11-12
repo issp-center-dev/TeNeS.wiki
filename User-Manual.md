@@ -1,3 +1,5 @@
+[日本語/EN]
+
 # version
 COMMIT 29d109a347074b398d6a41d1c80c170369fe8c2f  (2019-09-19 17:58 JST)
 
