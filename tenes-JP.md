@@ -1,22 +1,23 @@
 [日本語/[ENGLISH](tenes)]
 
 # version
-COMMIT 29d109a347074b398d6a41d1c80c170369fe8c2f  (2019-09-19 17:58 JST)
+COMMIT bbeccc31649fb5e19db452795453ea143d625bce  (2019-11-18 14:45 JST)
 
 # 実行
 
 ``` bash
 $ tenes --help
-TeNeS: PEPS+CTM method for solving 2D quantum lattice system
-Usage: tenes [OPTIONS] input_toml
+TeNeS: TEnsor NEtwork Solver for 2D quantum lattice system
 
-Positionals:
-  input_toml TEXT REQUIRED    Input TOML file
+  Usage:
+    tenes [--quiet] <input_toml>
+    tenes --help
+    tenes --version
 
-Options:
-  -h,--help                   Print this help message and exit
-  -v,--version                Show version information
-
+  Options:
+    -h --help       Show this help message.
+    -v --version    Show the version.
+    -q --quiet      Do not print any messages.
 ```
 
 - 引数として入力ファイル名を取る
@@ -25,7 +26,7 @@ Options:
     - `version`
 
 ``` bash
-tnsolve input.toml
+tenes input.toml
 ```
 
 # 入力ファイル
