@@ -1,7 +1,7 @@
 [日本語/EN]
 
 # version
-COMMIT 2794d3305f22a6096356284297e4b9bd4664c718  (2019-11-12 18:12 JST)
+COMMIT bbeccc31649fb5e19db452795453ea143d625bce  (2019-11-18 14:45 JST)
 
 # 概要
 `tenes_simple` は、TeNeS のメインプログラムである `tenes` の入力ファイルを生成するツールです。
