@@ -1,4 +1,4 @@
-[日本語/EN]
+[日本語/[ENGLISH](tenes)]
 
 # version
 COMMIT 29d109a347074b398d6a41d1c80c170369fe8c2f  (2019-09-19 17:58 JST)
